@@ -1,0 +1,23 @@
+@config
+@Author=Alfred Rahlfs
+@Converter=Adrian Negrea, Oliver Glanz, Saulo de Oliveira Cantanhêde
+@ConverterVersion=0.0.2 (December 15, 2026)
+@Edition=1935
+@Editors=CCAT, Eliran Wong
+@Name=LXX
+@Note=?
+@Source=https://github.com/eliranwong/LXX-Rahlfs-1935
+@Source:=https://github.com/eliranwong/LXX-Rahlfs-1935
+@Version=0.0.2
+@dateWritten=2026-12-15T19:37:53Z
+@fmt=text-orig-full={word}
+@fmt:text-orig-full={word} 
+@levelConstraints=subverse < verse
+@sectionFeatures=book,chapter,verse
+@sectionTypes=book,chapter,verse
+@structureFeatures=book,chapter,verse,subverse
+@structureTypes=book,chapter,verse,subverse
+@writtenBy=Text-Fabric
+@writtenBy=Text-Fabric
+@dateWritten=2026-12-15T20:11:19Z
+
