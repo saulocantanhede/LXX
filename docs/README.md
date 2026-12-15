@@ -1,0 +1,21 @@
+<a name="start"></a>
+
+# The Septuagint - Features
+
+In Text-Fabric, a 'feature' refers to attributes associated with a certain nodes type (like signs and words). The feature value provide additional information specific to the attribute of that node.
+
+[All features listed by feature name](featuresbyname.md#start).
+
+The full featureset of this Text-Fabric dataset can also be viewed by different grouping methods:
+* [Grouped by feature type](featuresbytype.md#start)
+     * [`Node`](featuresbytype.md#node): the fundamental units or entities in the data model.
+     * [`Edge`](featuresbytype.md#edge): relationships or links, establishing connections between nodes in the data model.
+* [Grouped by node type](featuresbynodetype.md#start):
+     * [`word`](featuresbynodetype.md#word): represents individual words in the text.
+     * [`subverse`](featuresbynodetype.md#subverse): subdivisions of standard verse numbers that account for differences in length, division, or order from the Hebrew Masoretic Text.
+     * [`verse`](featuresbynodetype.md#verse): pertains to divisions within a larger textual unit, specificaly the biblical verse.
+     * [`chapter`](featuresbynodetype.md#chapter): divisions within the text that group related content together, specificaly the biblical chapter.
+     * [`book`](featuresbynodetype.md#book): the highest-level division within the text, corresponding to a biblical book.
+* [Grouped by datatype](featuresbydatatype.md#start):
+     * [`integer`](featuresbydatatype.md#integer): Datatype of feature is integer.
+     * [`string`](featuresbydatatype.md#string): Datatype of feature is string.
