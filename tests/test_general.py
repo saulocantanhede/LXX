@@ -11,11 +11,13 @@ latest_data_folder = sorted(os.listdir(os.path.join(ROOT_DIR, TF_FOLDER)), key=l
 
 TF = Fabric(locations=os.path.join(ROOT_DIR, TF_FOLDER, latest_data_folder))
 
-TF.load('')
-all_features = TF.explore(silent=True, show=False)
-api = TF.load(all_features['nodes'] + all_features['edges'])
+api = TF.load('''
+    otype abc_order bol_gloss bol_lexeme_dict book case chapter degree freq_lemma gloss gn lex lex_utf8 mood morphology nu orig_order ps sp strongs subverse tense translit_SBL verse voice word
+''')
+api.loadLog()
+api.makeAvailableIn(globals())
 
-F, T, L = TF.api.F, TF.api.T, TF.api.L
+F, L, T = api.F, api.L, api.T
 
 def test_sections_and_words_present(tf_api):
     words = F.otype.s("word")
