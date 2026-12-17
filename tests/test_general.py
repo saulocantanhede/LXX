@@ -15,6 +15,8 @@ TF.load('')
 all_features = TF.explore(silent=True, show=False)
 api = TF.load(all_features['nodes'] + all_features['edges'])
 
+F, T, L = TF.api.F, TF.api.T, TF.api.L
+
 def test_sections_and_words_present(tf_api):
     words = F.otype.s("word")
     books = F.otype.s("book")
