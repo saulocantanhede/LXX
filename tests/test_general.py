@@ -29,7 +29,7 @@ latest_data_folder = get_latest_tf_dir(TF_BASE_DIR)
 TF = Fabric(locations=os.path.join(TF_BASE_DIR, latest_data_folder))
 
 features = '''
-otype abc_order bol_gloss bol_lexeme_dict book book_english book_short case chapter degree freq_lemma gender gloss lemma mood morph number person sp strong subverse tense text translit translit_SBL type unaccent verse voice
+otype abc_order bol_gloss bol_lexeme_dict book book_english book_short case chapter degree freq_lemma gender gloss lemma mood morph num number person sp strong subverse tense text translit translit_SBL type unaccent verse voice
 '''
 
 api = TF.load(features)
