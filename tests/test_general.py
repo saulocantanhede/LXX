@@ -6,14 +6,33 @@ import collections
 from tf.fabric import Fabric
 
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TF_FOLDER = 'tf'
-latest_data_folder = sorted(os.listdir(os.path.join(ROOT_DIR, TF_FOLDER)), key=lambda v: tuple(int(p) for p in v.split('.')))[-1]
+TF_BASE_DIR = os.path.join(ROOT_DIR, 'tf')
 
-TF = Fabric(locations=os.path.join(ROOT_DIR, TF_FOLDER, latest_data_folder))
+def version_sort_key(name: str):
+    parts = tuple(int(p) for p in name.split('.') if p.isdigit())
+    # Rank dotted semver folders (e.g. 0.0.5) above legacy year folders (e.g. 1935)
+    is_semver = 1 if '.' in name else 0
+    return (is_semver, parts)
 
-api = TF.load('''
-    otype abc_order bol_gloss bol_lexeme_dict book book_english book_short case chapter degree freq_lemma gender gloss lemma mood morph number person sp strong subverse tense text translit translit_SBL type unaccent verse voice
-''')
+
+def get_latest_tf_dir(base_dir: str) -> str:
+    candidates = [
+        entry
+        for entry in os.listdir(base_dir)
+        if os.path.isdir(os.path.join(base_dir, entry)) and not entry.startswith('.')
+    ]
+    if not candidates:
+        raise FileNotFoundError(f'No TF version directories found in {base_dir}')
+    return sorted(candidates, key=version_sort_key)[-1]
+
+latest_data_folder = get_latest_tf_dir(TF_BASE_DIR)
+TF = Fabric(locations=os.path.join(TF_BASE_DIR, latest_data_folder))
+
+features = '''
+otype abc_order bol_gloss bol_lexeme_dict book book_english book_short case chapter degree freq_lemma gender gloss lemma mood morph number person sp strong subverse tense text translit translit_SBL type unaccent verse voice
+'''
+
+api = TF.load(features)
 api.loadLog()
 api.makeAvailableIn(globals())
 
