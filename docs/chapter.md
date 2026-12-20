@@ -1,8 +1,8 @@
-Doc4TF pages for LXX (version 0.0.4)
+Doc4TF pages for LXX (version 0.0.5)
 # Feature: chapter
 Data type|Feature type|Available for nodes
 ---|---|---
-[`Integer`](featuresbydatatype.md#integer)|[`Node`](featuresbytype.md#node)| [`chapter`](featuresbynodetype.md#chapter)  [`verse`](featuresbynodetype.md#verse)  [`subverse`](featuresbynodetype.md#subverse)  [`word`](featuresbynodetype.md#word) 
+[`Integer`](featuresbydatatype.md#integer)|[`Node`](featuresbytype.md#node)| [`chapter`](featuresbynodetype.md#chapter)  [`verse`](featuresbynodetype.md#verse)  [`word`](featuresbynodetype.md#word) 
 ## Description
 chapter
 ## Feature Values
@@ -29,13 +29,13 @@ Value|Occurences
 3|1328
 4|1209
 7|1131
-5|1119
+5|1121
 8|1118
 6|1094
-9|1049
+9|1050
 11|968
 
-Total frequency of feature: 30371. Note: table truncated.
+Total frequency of feature: 30375. Note: table truncated.
  ### Frequency for nodetype [subverse](featuresbynodetype.md#subverse)
 Value|Occurences
 ---|---
@@ -44,13 +44,13 @@ Value|Occurences
 3|1328
 4|1209
 7|1131
-5|1119
+5|1121
 8|1118
 6|1094
-9|1049
+9|1050
 11|968
 
-Total frequency of feature: 30371. Note: table truncated.
+Total frequency of feature: 30375. Note: table truncated.
  ### Frequency for nodetype [word](featuresbynodetype.md#word)
 Value|Occurences
 ---|---
@@ -68,4 +68,4 @@ Value|Occurences
 Total frequency of feature: 623693. Note: table truncated.
   
 
-Created on Dec. 15, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb) 
+Created on Dec. 20, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb) 

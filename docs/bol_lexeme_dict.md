@@ -1,4 +1,4 @@
-Doc4TF pages for LXX (version 0.0.4)
+Doc4TF pages for LXX (version 0.0.5)
 # Feature: bol_lexeme_dict
 Data type|Feature type|Available for nodes
 ---|---|---
@@ -9,7 +9,6 @@ BOL dictionary form of lemma
 ### Frequency for nodetype [word](featuresbynodetype.md#word)
 Value|Occurences
 ---|---
-|88457
 ὁ, ἡ, τό|88444
 καί|62231
 αὐτός, -ή, -ό|29396
@@ -19,8 +18,9 @@ Value|Occurences
 ἐπί|7313
 εἰμί|6832
 πᾶς, πᾶσα, πᾶν|6827
+οὐ|6411
 
-Total frequency of feature: 623693. Note: table truncated.
+Total frequency of feature: 535236. Note: table truncated.
   
 
-Created on Dec. 15, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb) 
+Created on Dec. 20, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb) 

@@ -1,28 +1,28 @@
-Doc4TF pages for LXX (version 0.0.4)
+Doc4TF pages for LXX (version 0.0.5)
 # Overview features by node type
 Overview by [name](featuresbyname.md), [data type](featuresbydatatype.md), or [feature type](featuresbytype.md).
 ## book
 
 Feature|Feature type|Data type|Description|Examples
 ---|---|---|---|---
-[`book`](book.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|book|`Abdias` `Aggaeus` `Amos` `Baruch`
+[`book`](book.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|book name (full name)|`Abdias` `Aggaeus` `Amos` `Baruch`
 [`book_english`](book_english.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|book name in English|`Amos` `Baruch` `Bel_and_the_Dragon_OG` `Bel_and_the_Dragon_Th`
-[`book_short`](book_short.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|short book name|`1CH` `1ES` `1KI` `1MA`
+[`book_short`](book_short.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|book name (abbreviated)|`1CH` `1ES` `1KI` `1MA`
 ## chapter
 
 Feature|Feature type|Data type|Description|Examples
 ---|---|---|---|---
-[`book`](book.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|book|`Abdias` `Aggaeus` `Amos` `Baruch`
+[`book`](book.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|book name (full name)|`Abdias` `Aggaeus` `Amos` `Baruch`
 [`book_english`](book_english.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|book name in English|`Amos` `Baruch` `Bel_and_the_Dragon_OG` `Bel_and_the_Dragon_Th`
-[`book_short`](book_short.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|short book name|`1CH` `1ES` `1KI` `1MA`
+[`book_short`](book_short.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|book name (abbreviated)|`1CH` `1ES` `1KI` `1MA`
 [`chapter`](chapter.md#readme)|[`Node`](featuresbytype.md#Node)|[`Integer`](featuresbydatatype.md#Integer)|chapter|`1` `2` `3` `4`
 ## verse
 
 Feature|Feature type|Data type|Description|Examples
 ---|---|---|---|---
-[`book`](book.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|book|`Abdias` `Aggaeus` `Amos` `Baruch`
+[`book`](book.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|book name (full name)|`Abdias` `Aggaeus` `Amos` `Baruch`
 [`book_english`](book_english.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|book name in English|`Amos` `Baruch` `Bel_and_the_Dragon_OG` `Bel_and_the_Dragon_Th`
-[`book_short`](book_short.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|short book name|`1CH` `1ES` `1KI` `1MA`
+[`book_short`](book_short.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|book name (abbreviated)|`1CH` `1ES` `1KI` `1MA`
 [`chapter`](chapter.md#readme)|[`Node`](featuresbytype.md#Node)|[`Integer`](featuresbydatatype.md#Integer)|chapter|`1` `2` `3` `4`
 [`verse`](verse.md#readme)|[`Node`](featuresbytype.md#Node)|[`Integer`](featuresbydatatype.md#Integer)|verse|`2` `3` `1` `4`
 ## subverse
@@ -34,33 +34,34 @@ Feature|Feature type|Data type|Description|Examples
 
 Feature|Feature type|Data type|Description|Examples
 ---|---|---|---|---
-[`abc_order`](abc_order.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|dictionary order|`9434` `7030` `2164` `4638`
-[`bol_gloss`](bol_gloss.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|BOL English gloss|`the` `` `and, even, also, namely` `he, she, it, they, them, same`
-[`bol_lexeme_dict`](bol_lexeme_dict.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|BOL dictionary form of lemma|`` `ὁ, ἡ, τό` `καί` `αὐτός, -ή, -ό`
-[`book`](book.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|book|`Abdias` `Aggaeus` `Amos` `Baruch`
+[`abc_order`](abc_order.md#readme)|[`Node`](featuresbytype.md#Node)|[`Integer`](featuresbydatatype.md#Integer)|dictionary order|`9434` `7030` `2164` `4638`
+[`bol_gloss`](bol_gloss.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|BOL English gloss|`the` `and, even, also, namely` `he, she, it, they, them, same` `in, on, among`
+[`bol_lexeme_dict`](bol_lexeme_dict.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|BOL dictionary form of lemma|`ὁ, ἡ, τό` `καί` `αὐτός, -ή, -ό` `ἐν`
+[`book`](book.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|book name (full name)|`Abdias` `Aggaeus` `Amos` `Baruch`
 [`book_english`](book_english.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|book name in English|`Amos` `Baruch` `Bel_and_the_Dragon_OG` `Bel_and_the_Dragon_Th`
-[`book_short`](book_short.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|short book name|`1CH` `1ES` `1KI` `1MA`
-[`case`](case.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|case|`Acc` `Gen` `Nom` `Dat`
+[`book_short`](book_short.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|book name (abbreviated)|`1CH` `1ES` `1KI` `1MA`
+[`case`](case.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|grammatical case|`accusative` `genitive` `nominative` `dative`
 [`chapter`](chapter.md#readme)|[`Node`](featuresbytype.md#Node)|[`Integer`](featuresbydatatype.md#Integer)|chapter|`1` `2` `3` `4`
-[`degree`](degree.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|degree|`Superlative` `Compar`
-[`freq_lemma`](freq_lemma.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|frequency of word in corpus|`88444` `62231` `29396` `14316`
-[`g_cons_utf8`](g_cons_utf8.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|word without accents|`ο` `και` `αυτος` `εν`
+[`degree`](degree.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|grammatical degree|`superlative` `comparative`
+[`freq_lemma`](freq_lemma.md#readme)|[`Node`](featuresbytype.md#Node)|[`Integer`](featuresbydatatype.md#Integer)|frequency of word in corpus|`88444` `62231` `29396` `14316`
+[`gender`](gender.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|grammatical gender|`masculine` `feminine` `neuter`
 [`gloss`](gloss.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|gloss|`the` `and; even` `he; him` `in`
-[`gn`](gn.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|gender|`Masc` `Fem` `Neut`
-[`lex`](lex.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|lemma transliteration|`o` `kai` `autos` `en`
-[`lex_utf8`](lex_utf8.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|normalized word|`ὁ` `καί` `αὐτός` `ἐν`
-[`mood`](mood.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|mood|`Ind` `Part` `Infin` `Imperative`
-[`morphology`](morphology.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|morphology|`C` `P` `N.NSM` `D`
-[`nu`](nu.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|number|`Sing` `Plur` `Dual`
-[`orig_order`](orig_order.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|original word order|`1` `10` `100` `1000`
-[`ps`](ps.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|person|`3rd` `2nd` `1st`
-[`sp`](sp.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|part of speech|`noun` `verb` `pronoun, article` `conjunction`
-[`strongs`](strongs.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|strongs number|`G3588` `G2532` `` `G846`
-[`tense`](tense.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|tense|`Aor` `Pres` `Fut` `Perf`
+[`lemma`](lemma.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|lexical lemma|`ὁ` `καί` `αὐτός` `ἐν`
+[`mood`](mood.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|verbal mood|`indicative` `participle` `infinitive` `imperative`
+[`morph`](morph.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|morphological tag|`C` `P` `N-NSM` `D`
+[`num`](num.md#readme)|[`Node`](featuresbytype.md#Node)|[`Integer`](featuresbydatatype.md#Integer)|sequence word number|`1` `2` `3` `4`
+[`number`](number.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|grammatical number|`singular` `plural` `dual`
+[`person`](person.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|grammatical person|`p3` `p2` `p1`
+[`sp`](sp.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|part of speech|`subs` `verb` `art` `conj`
+[`strong`](strong.md#readme)|[`Node`](featuresbytype.md#Node)|[`Integer`](featuresbydatatype.md#Integer)|Strong number|`3588` `2532` `846` `1722`
+[`tense`](tense.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|verbal tense|`aorist` `present` `future` `perfect`
+[`text`](text.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|the text of the word as it appears in the surface text|`καὶ` `ἐν` `τοῦ` `αὐτοῦ`
+[`translit`](translit.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|No feature description|`o` `kai` `autos` `en`
 [`translit_SBL`](translit_SBL.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|SBL transliteration|`kai` `en` `tou` `autou`
+[`type`](type.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|morphological type|`demonstrative` `personal/possessive` `relative` `interrogative/indefinite`
+[`unaccent`](unaccent.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|No feature description|`ο` `και` `αυτος` `εν`
 [`verse`](verse.md#readme)|[`Node`](featuresbytype.md#Node)|[`Integer`](featuresbydatatype.md#Integer)|verse|`2` `3` `1` `4`
-[`voice`](voice.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|voice|`Act` `Mid` `Pass`
-[`word`](word.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|text realized word|`καὶ` `ἐν` `τοῦ` `αὐτοῦ`
+[`voice`](voice.md#readme)|[`Node`](featuresbytype.md#Node)|[`String`](featuresbydatatype.md#String)|verbal voice|`active` `middle` `passive`
 
 
-Created on Dec. 15, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb)
+Created on Dec. 20, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb)

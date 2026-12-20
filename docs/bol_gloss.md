@@ -1,4 +1,4 @@
-Doc4TF pages for LXX (version 0.0.4)
+Doc4TF pages for LXX (version 0.0.5)
 # Feature: bol_gloss
 Data type|Feature type|Available for nodes
 ---|---|---
@@ -10,7 +10,6 @@ BOL English gloss
 Value|Occurences
 ---|---
 the|88444
-|87222
 and, even, also, namely|62231
 he, she, it, they, them, same|29396
 in, on, among|14316
@@ -19,8 +18,9 @@ into, in, among, till, for|7470
 on, to, against, on the basis of, at|7313
 am, exist|6832
 all, the whole, every kind of|6827
+no, not|6411
 
-Total frequency of feature: 623693. Note: table truncated.
+Total frequency of feature: 536471. Note: table truncated.
   
 
-Created on Dec. 15, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb) 
+Created on Dec. 20, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb) 

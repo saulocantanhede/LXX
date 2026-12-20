@@ -1,4 +1,4 @@
-Doc4TF pages for LXX (version 0.0.4)
+Doc4TF pages for LXX (version 0.0.5)
 # Feature: translit_SBL
 Data type|Feature type|Available for nodes
 ---|---|---
@@ -23,4 +23,4 @@ tō|6538
 Total frequency of feature: 623693. Note: table truncated.
   
 
-Created on Dec. 15, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb) 
+Created on Dec. 20, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb) 

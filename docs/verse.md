@@ -1,4 +1,4 @@
-Doc4TF pages for LXX (version 0.0.4)
+Doc4TF pages for LXX (version 0.0.5)
 # Feature: verse
 Data type|Feature type|Available for nodes
 ---|---|---
@@ -10,32 +10,32 @@ verse
 Value|Occurences
 ---|---
 2|1170
-3|1168
+3|1169
 1|1165
 4|1162
 5|1161
 6|1153
 7|1136
-8|1129
+8|1130
 9|1120
 10|1097
 
-Total frequency of feature: 30371. Note: table truncated.
+Total frequency of feature: 30375. Note: table truncated.
  ### Frequency for nodetype [subverse](featuresbynodetype.md#subverse)
 Value|Occurences
 ---|---
 2|1170
-3|1168
+3|1169
 1|1165
 4|1162
 5|1161
 6|1153
 7|1136
-8|1129
+8|1130
 9|1120
 10|1097
 
-Total frequency of feature: 30371. Note: table truncated.
+Total frequency of feature: 30375. Note: table truncated.
  ### Frequency for nodetype [word](featuresbynodetype.md#word)
 Value|Occurences
 ---|---
@@ -53,4 +53,4 @@ Value|Occurences
 Total frequency of feature: 623693. Note: table truncated.
   
 
-Created on Dec. 15, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb) 
+Created on Dec. 20, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb) 

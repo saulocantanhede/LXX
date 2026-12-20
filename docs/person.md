@@ -1,19 +1,19 @@
-Doc4TF pages for LXX (version 0.0.4)
-# Feature: nu
+Doc4TF pages for LXX (version 0.0.5)
+# Feature: person
 Data type|Feature type|Available for nodes
 ---|---|---
 [`String`](featuresbydatatype.md#string)|[`Node`](featuresbytype.md#node)| [`word`](featuresbynodetype.md#word) 
 ## Description
-number
+grammatical person
 ## Feature Values
 ### Frequency for nodetype [word](featuresbynodetype.md#word)
 Value|Occurences
 ---|---
-Sing|325395
-Plur|126974
-Dual|49
+p3|55239
+p2|14646
+p1|9384
 
-Total frequency of feature: 452418.
+Total frequency of feature: 79269.
   
 
-Created on Dec. 15, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb) 
+Created on Dec. 20, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb) 

@@ -1,10 +1,10 @@
-Doc4TF pages for LXX (version 0.0.4)
+Doc4TF pages for LXX (version 0.0.5)
 # Feature: book_short
 Data type|Feature type|Available for nodes
 ---|---|---
-[`String`](featuresbydatatype.md#string)|[`Node`](featuresbytype.md#node)| [`book`](featuresbynodetype.md#book)  [`chapter`](featuresbynodetype.md#chapter)  [`verse`](featuresbynodetype.md#verse)  [`subverse`](featuresbynodetype.md#subverse)  [`word`](featuresbynodetype.md#word) 
+[`String`](featuresbydatatype.md#string)|[`Node`](featuresbytype.md#node)| [`book`](featuresbynodetype.md#book)  [`chapter`](featuresbynodetype.md#chapter)  [`verse`](featuresbynodetype.md#verse)  [`word`](featuresbynodetype.md#word) 
 ## Description
-short book name
+book name (abbreviated)
 ## Feature Values
 ### Frequency for nodetype [book](featuresbynodetype.md#book)
 Value|Occurences
@@ -50,7 +50,7 @@ EXO|1163
 JOB|1069
 DEU|959
 
-Total frequency of feature: 30371. Note: table truncated.
+Total frequency of feature: 30375. Note: table truncated.
  ### Frequency for nodetype [subverse](featuresbynodetype.md#subverse)
 Value|Occurences
 ---|---
@@ -65,7 +65,7 @@ EXO|1163
 JOB|1069
 DEU|959
 
-Total frequency of feature: 30371. Note: table truncated.
+Total frequency of feature: 30375. Note: table truncated.
  ### Frequency for nodetype [word](featuresbynodetype.md#word)
 Value|Occurences
 ---|---
@@ -83,4 +83,4 @@ DEU|22990
 Total frequency of feature: 623693. Note: table truncated.
   
 
-Created on Dec. 15, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb) 
+Created on Dec. 20, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb) 

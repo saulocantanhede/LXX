@@ -1,19 +1,19 @@
-Doc4TF pages for LXX (version 0.0.4)
-# Feature: ps
+Doc4TF pages for LXX (version 0.0.5)
+# Feature: number
 Data type|Feature type|Available for nodes
 ---|---|---
 [`String`](featuresbydatatype.md#string)|[`Node`](featuresbytype.md#node)| [`word`](featuresbynodetype.md#word) 
 ## Description
-person
+grammatical number
 ## Feature Values
 ### Frequency for nodetype [word](featuresbynodetype.md#word)
 Value|Occurences
 ---|---
-3rd|55239
-2nd|14646
-1st|9384
+singular|325395
+plural|126974
+dual|49
 
-Total frequency of feature: 79269.
+Total frequency of feature: 452418.
   
 
-Created on Dec. 15, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb) 
+Created on Dec. 20, 2026 using [Doc4TF version 0.5.2 (July 10, 2024)](https://github.com/tonyjurg/Doc4TF/blob/main/CreateFeatureDoc.ipynb) 
