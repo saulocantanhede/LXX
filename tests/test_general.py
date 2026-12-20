@@ -12,7 +12,7 @@ latest_data_folder = sorted(os.listdir(os.path.join(ROOT_DIR, TF_FOLDER)), key=l
 TF = Fabric(locations=os.path.join(ROOT_DIR, TF_FOLDER, latest_data_folder))
 
 api = TF.load('''
-    otype abc_order bol_gloss bol_lexeme_dict book case chapter degree freq_lemma gloss gn lex lex_utf8 mood morphology nu orig_order ps sp strongs subverse tense translit_SBL verse voice word
+    otype abc_order bol_gloss bol_lexeme_dict book book_english book_short case chapter degree freq_lemma gender gloss lemma mood morph number person sp strong subverse tense text translit translit_SBL type unaccent verse voice
 ''')
 api.loadLog()
 api.makeAvailableIn(globals())
