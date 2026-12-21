@@ -6,13 +6,13 @@
 @Note=?
 @Source:=https://github.com/eliranwong/LXX-Rahlfs-1935
 @Version=1935
-@dateWritten=2026-12-15T19:32:55Z
+@dateWritten=2021-12-24T02:16:04Z
 @description=frequency of word in corpus
 @valueType=str
 @version=0.0.1
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-15T19:34:29Z
+@dateWritten=2026-12-21T11:46:16Z
 
 14316
 236

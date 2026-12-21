@@ -6,13 +6,13 @@
 @Note=?
 @Source:=https://github.com/eliranwong/LXX-Rahlfs-1935
 @Version=1935
-@dateWritten=2026-12-15T19:33:01Z
+@dateWritten=2021-12-24T02:16:23Z
 @description=verse
 @valueType=int
 @version=0.0.1
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-15T19:34:37Z
+@dateWritten=2026-12-21T11:46:25Z
 
 1
 1

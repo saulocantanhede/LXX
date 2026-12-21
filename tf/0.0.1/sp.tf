@@ -1,17 +1,18 @@
 @node
-@Author=Alfred Rahlfs
-@Converter=Adrian Negrea, Oliver Glanz, Saulo de Oliveira Cantanhêde
-@ConverterVersion=0.0.1 (December 15, 2026)
-@Edition=1935
-@Editors=CCAT, Eliran Wong
+@Author=?
+@Converter=Adrian Negrea
+@Editors=Adrian Negrea, Oliver Glanz
 @Name=LXX
-@Source=https://github.com/eliranwong/LXX-Rahlfs-1935
-@Version=0.0.1
+@Note=?
+@Source:=?
+@Version=?
+@dateWritten=2021-12-23T04:29:04Z
 @description=part of speech
 @valueType=str
 @version=0.0.1
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-15T19:34:35Z
+@writtenBy=Text-Fabric
+@dateWritten=2026-12-21T11:46:23Z
 
 preposition
 noun

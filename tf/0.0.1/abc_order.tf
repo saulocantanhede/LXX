@@ -6,13 +6,13 @@
 @Note=?
 @Source:=https://github.com/eliranwong/LXX-Rahlfs-1935
 @Version=1935
-@dateWritten=2026-12-15T19:32:52Z
+@dateWritten=2021-12-24T02:15:59Z
 @description=dictionary order
 @valueType=str
 @version=0.0.1
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-15T19:34:26Z
+@dateWritten=2026-12-21T11:46:12Z
 
 4638
 1835
