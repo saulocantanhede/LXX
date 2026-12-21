@@ -1,19 +1,19 @@
 @node
 @Author=Alfred Rahlfs
 @Converter=Adrian Negrea, Oliver Glanz, Saulo de Oliveira Cantanhêde
-@ConverterVersion=0.0.4 (December 16, 2026)
+@ConverterVersion=0.0.5 (December 21, 2026)
 @Edition=1935
 @Editors=CCAT, Eliran Wong
 @Name=LXX
 @Source=https://github.com/eliranwong/LXX-Rahlfs-1935
-@Version=0.0.4
-@dateWritten=2026-12-20T15:33:50Z
+@Version=0.0.5
+@dateWritten=2026-12-21T12:05:58Z
 @description=book name (abbreviated)
 @valueType=str
 @version=0.0.5
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-20T15:34:52Z
+@dateWritten=2026-12-21T12:09:17Z
 
 GEN
 GEN

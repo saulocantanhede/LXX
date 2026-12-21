@@ -6,13 +6,13 @@
 @Note=?
 @Source:=?
 @Version=?
-@dateWritten=2026-12-15T19:37:45Z
+@dateWritten=2026-12-21T11:58:50Z
 @description=gloss
 @valueType=str
 @version=0.0.3
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-15T20:11:11Z
+@dateWritten=2026-12-21T12:02:04Z
 
 in
 origin; beginning

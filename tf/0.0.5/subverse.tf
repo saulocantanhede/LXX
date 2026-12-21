@@ -1,19 +1,19 @@
 @node
 @Author=Alfred Rahlfs
 @Converter=Adrian Negrea, Oliver Glanz, Saulo de Oliveira Cantanhêde
-@ConverterVersion=0.0.2 (December 15, 2026)
+@ConverterVersion=0.0.3 (December 21, 2026)
 @Edition=1935
 @Editors=CCAT, Eliran Wong
 @Name=LXX
 @Source=https://github.com/eliranwong/LXX-Rahlfs-1935
-@Version=0.0.2
-@dateWritten=2026-12-20T15:33:52Z
+@Version=0.0.3
+@dateWritten=2026-12-21T12:06:07Z
 @description=subverse
 @valueType=str
 @version=0.0.5
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-20T15:34:59Z
+@dateWritten=2026-12-21T12:09:25Z
 
 624886	a
 a

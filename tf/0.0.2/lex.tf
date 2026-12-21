@@ -6,13 +6,13 @@
 @Note=?
 @Source:=https://github.com/eliranwong/LXX-Rahlfs-1935
 @Version=1935
-@dateWritten=2026-12-15T19:34:32Z
+@dateWritten=2026-12-21T11:57:20Z
 @description=lemma transliteration
 @valueType=str
 @version=0.0.2
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-15T19:37:46Z
+@dateWritten=2026-12-21T11:58:51Z
 
 en
 arkhe

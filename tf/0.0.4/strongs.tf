@@ -6,13 +6,13 @@
 @Note=?
 @Source:=?
 @Version=?
-@dateWritten=2026-12-15T20:11:16Z
+@dateWritten=2026-12-21T12:02:09Z
 @description=strongs number
 @valueType=str
 @version=0.0.4
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-16T18:07:17Z
+@dateWritten=2026-12-21T12:06:06Z
 
 G1722
 G746

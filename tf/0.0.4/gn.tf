@@ -1,19 +1,19 @@
 @node
 @Author=Alfred Rahlfs
 @Converter=Adrian Negrea, Oliver Glanz, Saulo de Oliveira Cantanhêde
-@ConverterVersion=0.0.1 (December 15, 2026)
+@ConverterVersion=0.0.2 (December 21, 2026)
 @Edition=1935
 @Editors=CCAT, Eliran Wong
 @Name=LXX
 @Source=https://github.com/eliranwong/LXX-Rahlfs-1935
-@Version=0.0.1
-@dateWritten=2026-12-15T20:11:12Z
+@Version=0.0.2
+@dateWritten=2026-12-21T12:02:04Z
 @description=grammatical gender
 @valueType=str
 @version=0.0.4
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-16T18:07:12Z
+@dateWritten=2026-12-21T12:06:02Z
 
 2	Fem
 4	Masc

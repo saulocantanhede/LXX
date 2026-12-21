@@ -6,13 +6,13 @@
 @Note=?
 @Source:=https://github.com/eliranwong/LXX-Rahlfs-1935
 @Version=1935
-@dateWritten=2026-12-15T20:11:17Z
+@dateWritten=2026-12-21T12:02:09Z
 @description=SBL transliteration
 @valueType=str
 @version=0.0.4
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-16T18:07:17Z
+@dateWritten=2026-12-21T12:06:07Z
 
 en
 archē

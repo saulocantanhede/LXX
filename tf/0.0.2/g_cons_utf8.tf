@@ -6,13 +6,13 @@
 @Note=?
 @Source:=https://github.com/eliranwong/LXX-Rahlfs-1935
 @Version=1935
-@dateWritten=2026-12-15T19:34:30Z
+@dateWritten=2026-12-21T11:57:18Z
 @description=word without accents
 @valueType=str
 @version=0.0.2
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-15T19:37:44Z
+@dateWritten=2026-12-21T11:58:50Z
 
 εν
 αρχη

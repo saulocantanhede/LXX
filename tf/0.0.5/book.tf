@@ -1,21 +1,21 @@
 @node
 @Author=Alfred Rahlfs
 @Converter=Adrian Negrea, Oliver Glanz, Saulo de Oliveira Cantanhêde
-@ConverterVersion=0.0.4 (December 16, 2026)
+@ConverterVersion=0.0.5 (December 21, 2026)
 @Edition=1935
 @Editors=CCAT, Eliran Wong
 @Name=LXX
 @Note=?
 @Source=https://github.com/eliranwong/LXX-Rahlfs-1935
 @Source:=https://github.com/eliranwong/LXX-Rahlfs-1935
-@Version=0.0.4
-@dateWritten=2026-12-20T15:33:49Z
+@Version=0.0.5
+@dateWritten=2026-12-21T12:05:57Z
 @description=book name (full name)
 @valueType=str
 @version=0.0.5
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-20T15:34:50Z
+@dateWritten=2026-12-21T12:09:15Z
 
 Genesis
 Genesis

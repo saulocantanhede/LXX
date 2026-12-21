@@ -1,21 +1,18 @@
 @node
-@Author=Alfred Rahlfs
-@Converter=Adrian Negrea, Oliver Glanz, Saulo de Oliveira Cantanhêde
-@ConverterVersion=0.0.4 (December 16, 2026)
-@Edition=1935
+@Author=Rahlfs
+@Converter=Adrian Negrea, Oliver Glanz
 @Editors=CCAT, Eliran Wong
 @Name=LXX
 @Note=?
-@Source=https://github.com/eliranwong/LXX-Rahlfs-1935
 @Source:=https://github.com/eliranwong/LXX-Rahlfs-1935
-@Version=0.0.4
-@dateWritten=2026-12-15T20:11:18Z
+@Version=1935
+@dateWritten=2026-12-21T12:02:10Z
 @description=verse
 @valueType=int
 @version=0.0.4
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-16T18:07:18Z
+@dateWritten=2026-12-21T12:06:08Z
 
 1
 1
@@ -623710,7 +623707,7 @@
 64
 64
 64
-625209	1
+624886	1
 2
 3
 4
@@ -638263,7 +638260,7 @@
 21
 1
 2
-3
+4
 5
 6
 1
@@ -638343,7 +638340,7 @@
 5
 6
 7
-8
+9
 10
 11
 12
@@ -654081,7 +654078,3 @@
 62
 63
 64
-27
-28
-4
-9

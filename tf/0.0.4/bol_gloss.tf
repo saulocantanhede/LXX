@@ -6,13 +6,13 @@
 @Note=?
 @Source:=https://github.com/eliranwong/LXX-Rahlfs-1935
 @Version=1935
-@dateWritten=2026-12-15T20:11:06Z
+@dateWritten=2026-12-21T12:02:00Z
 @description=BOL English gloss
 @valueType=str
 @version=0.0.4
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-16T18:07:06Z
+@dateWritten=2026-12-21T12:05:55Z
 
 in, on, among
 ruler, beginning

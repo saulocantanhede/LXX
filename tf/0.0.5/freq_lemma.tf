@@ -1,17 +1,18 @@
 @node
-@Author=Alfred Rahlfs
-@Converter=Adrian Negrea, Oliver Glanz, Saulo de Oliveira Cantanhêde
-@ConverterVersion=0.0.5 (December 20, 2026)
-@Edition=1935
+@Author=Rahlfs
+@Converter=Adrian Negrea, Oliver Glanz
 @Editors=CCAT, Eliran Wong
 @Name=LXX
-@Source=https://github.com/eliranwong/LXX-Rahlfs-1935
-@Version=0.0.5
+@Note=?
+@Source:=https://github.com/eliranwong/LXX-Rahlfs-1935
+@Version=1935
+@dateWritten=2026-12-21T12:06:00Z
 @description=frequency of word in corpus
-@valueType=int
+@valueType=str
 @version=0.0.5
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-20T15:34:53Z
+@writtenBy=Text-Fabric
+@dateWritten=2026-12-21T12:09:18Z
 
 14316
 236

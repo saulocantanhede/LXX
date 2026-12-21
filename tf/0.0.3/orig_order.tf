@@ -6,13 +6,13 @@
 @Note=?
 @Source:=?
 @Version=?
-@dateWritten=2026-12-15T19:37:48Z
+@dateWritten=2026-12-21T11:58:54Z
 @description=original word order
 @valueType=str
 @version=0.0.3
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-15T20:11:15Z
+@dateWritten=2026-12-21T12:02:07Z
 
 1
 2

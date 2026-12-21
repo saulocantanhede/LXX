@@ -6,13 +6,13 @@
 @Note=?
 @Source:=https://github.com/eliranwong/LXX-Rahlfs-1935
 @Version=1935
-@dateWritten=2026-12-15T20:11:13Z
+@dateWritten=2026-12-21T12:02:06Z
 @description=morphology
 @valueType=str
 @version=0.0.4
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-16T18:07:14Z
+@dateWritten=2026-12-21T12:06:04Z
 
 P
 N.DSF

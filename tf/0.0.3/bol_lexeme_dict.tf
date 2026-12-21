@@ -6,13 +6,13 @@
 @Note=?
 @Source:=https://github.com/eliranwong/LXX-Rahlfs-1935
 @Version=1935
-@dateWritten=2026-12-15T19:37:41Z
+@dateWritten=2026-12-21T11:58:47Z
 @description=BOL dictionary form of lemma
 @valueType=str
 @version=0.0.3
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-15T20:11:06Z
+@dateWritten=2026-12-21T12:02:00Z
 
 ἐν
 ἀρχή, -ῆς, ἡ

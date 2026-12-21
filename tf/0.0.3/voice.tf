@@ -1,19 +1,19 @@
 @node
 @Author=Alfred Rahlfs
 @Converter=Adrian Negrea, Oliver Glanz, Saulo de Oliveira Cantanhêde
-@ConverterVersion=0.0.1 (December 15, 2026)
+@ConverterVersion=0.0.2 (December 21, 2026)
 @Edition=1935
 @Editors=CCAT, Eliran Wong
 @Name=LXX
 @Source=https://github.com/eliranwong/LXX-Rahlfs-1935
-@Version=0.0.1
-@dateWritten=2026-12-15T19:37:52Z
+@Version=0.0.2
+@dateWritten=2026-12-21T11:58:57Z
 @description=verbal voice
 @valueType=str
 @version=0.0.3
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-15T20:11:18Z
+@dateWritten=2026-12-21T12:02:10Z
 
 3	Act
 14	Act

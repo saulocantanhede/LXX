@@ -1,19 +1,19 @@
 @node
 @Author=Alfred Rahlfs
 @Converter=Adrian Negrea, Oliver Glanz, Saulo de Oliveira Cantanhêde
-@ConverterVersion=0.0.1 (December 15, 2026)
+@ConverterVersion=0.0.2 (December 21, 2026)
 @Edition=1935
 @Editors=CCAT, Eliran Wong
 @Name=LXX
 @Source=https://github.com/eliranwong/LXX-Rahlfs-1935
-@Version=0.0.1
-@dateWritten=2026-12-15T19:37:47Z
+@Version=0.0.2
+@dateWritten=2026-12-21T11:58:53Z
 @description=verbal mood
 @valueType=str
 @version=0.0.3
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-15T20:11:13Z
+@dateWritten=2026-12-21T12:02:06Z
 
 3	Ind
 14	Ind
