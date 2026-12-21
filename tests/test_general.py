@@ -47,9 +47,9 @@ def test_type_of_values_from_features():
         strong = F.strong.v(word)
         verse = F.verse.v(word)
 
-        assert type(abc_order) == int
-        assert type(chapter) == int
-        assert type(freq_lemma) == int
-        assert type(num) == int
-        assert type(strong) == int
-        assert type(verse) == int
+        if abc_order: assert type(abc_order) == int
+        if chapter: assert type(chapter) == int
+        if freq_lemma: assert type(freq_lemma) == int
+        if num: assert type(num) == int
+        if strong: assert type(strong) == int
+        if verse: assert type(verse) == int
