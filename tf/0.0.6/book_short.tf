@@ -7,13 +7,13 @@
 @Name=LXX
 @Source=https://github.com/eliranwong/LXX-Rahlfs-1935
 @Version=0.0.5
-@dateWritten=2026-12-21T12:12:30Z
+@dateWritten=2026-12-21T16:58:15Z
 @description=book name (abbreviated)
 @valueType=str
 @version=0.0.6
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-21T12:13:28Z
+@dateWritten=2026-12-21T16:59:15Z
 
 GEN
 GEN

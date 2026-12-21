@@ -9,13 +9,13 @@
 @Source=https://github.com/eliranwong/LXX-Rahlfs-1935
 @Source:=https://github.com/eliranwong/LXX-Rahlfs-1935
 @Version=0.0.5
-@dateWritten=2026-12-21T12:12:32Z
+@dateWritten=2026-12-21T16:58:17Z
 @description=verse
 @valueType=int
 @version=0.0.6
 @writtenBy=Text-Fabric
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-21T12:13:38Z
+@dateWritten=2026-12-21T16:59:25Z
 
 1
 1
@@ -638264,6 +638264,7 @@
 1
 2
 3
+4
 5
 6
 1
@@ -638344,6 +638345,7 @@
 6
 7
 8
+9
 10
 11
 12
@@ -653365,6 +653367,8 @@
 17
 23
 26
+27
+28
 29
 30
 1
@@ -654081,7 +654085,3 @@
 62
 63
 64
-27
-28
-4
-9

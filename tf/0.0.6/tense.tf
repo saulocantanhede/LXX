@@ -11,7 +11,7 @@
 @valueType=str
 @version=0.0.6
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-21T12:13:35Z
+@dateWritten=2026-12-21T16:59:22Z
 
 3	aorist
 14	imperfect
